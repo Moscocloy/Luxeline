@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shopping Cart</title>
+    <link rel="stylesheet" href="cart.css"> <!-- Link to your CSS file -->
+</head>
+<body>
+    <header>
+        <h1 class="logo">LUXELINE</h1>
+        <nav>
+            <a href="index.html">HOME</a>
+            <a href="shop.html">SHOP</a>
+            <a href="cart.html" class="active">CART</a>
+        </nav>
+    </header>
+
+    <main>
+        <h1>Your Shopping Cart</h1>
+        <section id="cart-items">
+            <!-- Example cart item -->
+            <div class="cart-item">
+                <img src="images/909a3662-8fc5-4df8-b9a6-50f4ac1d7df7.jpg.crdownload" alt="Product Image">
+                <div class="item-details">
+                    <h2>Product Name</h2>
+                    <p>Price: $50</p>
+                    <label for="quantity">Quantity:</label>
+                    <input type="number" id="quantity" name="quantity" value="1" min="1">
+                    <button class="remove-item">Remove</button>
+                </div>
+            </div>
+            <!-- Add more cart items dynamically -->
+        </section>
+
+        <section id="cart-summary">
+            <h2>Cart Summary</h2>
+            <p>Total Items: <span id="total-items">1</span></p>
+            <p>Total Price: $<span id="total-price">50</span></p>
+            <button id="checkout-button">Proceed to Checkout</button>
+        </section>
+    </main>
+
+    <!--footer-->
+    <footer>
+        <p>&copy; 2025 All Rights Reserved Luxeline LLC</p>
+         </footer>
+
+    <script src="scripts.js"></script> <!-- Link to your JavaScript file -->
+</body>
+</html>
